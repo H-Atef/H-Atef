@@ -58,4 +58,3 @@
 - **[AI Resume Screener](https://github.com/mohamed-halemo/AI-Resume_Screener)**: matches and ranks resumes against job descriptions. A collaboration, with my work mainly on the backend, architecture and models.
 - **[Curelytics](https://github.com/H-Atef/Django-Curelytics)**: medicine data, price tracking and symptom-based disease prediction.
 - **[HHMS](https://github.com/H-Atef/HHMS-hospital-system)**: desktop hospital management system.
-```[cite: 1]
