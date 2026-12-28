@@ -2,11 +2,11 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/hesham-atef33/" aria-label="LinkedIn">
-    <img src="https://cdn.simpleicons.org/linkedin/d4a24e" width="44" height="44" alt="LinkedIn">
+    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23d4a24e'%3E%3Cpath d='M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M18.5 18.5V13.2A3.26 3.26 0 0 0 15.24 9.94C14.39 9.94 13.4 10.46 12.92 11.24V10.13H10.13V18.5H12.92V13.57C12.92 12.8 13.54 12.17 14.31 12.17A1.4 1.4 0 0 1 15.71 13.57V18.5H18.5M6.88 8.56A1.68 1.68 0 0 0 8.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19A1.69 1.69 0 0 0 5.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56M8.27 18.5V10.13H5.5V18.5H8.27Z'/%3E%3C/svg%3E" width="44" height="44" alt="LinkedIn">
   </a>
   &nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://mail.google.com/mail/?view=cm&fs=1&to=h.atef3337@gmail.com" aria-label="Gmail">
-    <img src="https://cdn.simpleicons.org/gmail/EA4335" width="44" height="44" alt="Gmail">
+    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23EA4335'%3E%3Cpath d='M20 4H4C2.9 4 2 4.9 2 6V18C2 19.1 2.9 20 4 20H20C21.1 20 22 19.1 22 18V6C22 4.9 21.1 4 20 4ZM20 8L12 13L4 8V6L12 11L20 6V8Z'/%3E%3C/svg%3E" width="44" height="44" alt="Gmail">
   </a>
 </p>
 
@@ -89,4 +89,3 @@
 - **[AI Resume Screener](https://github.com/mohamed-halemo/AI-Resume_Screener)**: matches and ranks resumes against job descriptions. A collaboration, with my work mainly on the backend, architecture and models.
 - **[Curelytics](https://github.com/H-Atef/Django-Curelytics)**: medicine data, price tracking and symptom-based disease prediction.
 - **[HHMS](https://github.com/H-Atef/HHMS-hospital-system)**: desktop hospital management system.
-```[cite: 1]
