@@ -1,13 +1,13 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="banner.svg">
-    <source media="(prefers-color-scheme: light)" srcset="banner-light.svg">
-    <img src="banner.svg" alt="Hesham Atef, Software Developer" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="banner.svg?v=2">
+    <source media="(prefers-color-scheme: light)" srcset="banner-light.svg?v=2">
+    <img src="banner.svg?v=2" alt="Hesham Atef, Software Developer" width="100%">
   </picture>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/hesham-atef33/"><picture><source media="(prefers-color-scheme: dark)" srcset="linkedin.svg"><source media="(prefers-color-scheme: light)" srcset="linkedin-light.svg"><img src="linkedin.svg" width="44" height="44" alt="LinkedIn"></picture></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://mail.google.com/mail/?view=cm&fs=1&to=h.atef3337@gmail.com"><img src="gmail.svg" width="44" height="44" alt="Gmail"></a>
+  <a href="https://www.linkedin.com/in/hesham-atef33/"><picture><source media="(prefers-color-scheme: dark)" srcset="linkedin.svg?v=2"><source media="(prefers-color-scheme: light)" srcset="linkedin-light.svg?v=2"><img src="linkedin.svg?v=2" width="44" height="44" alt="LinkedIn"></picture></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://mail.google.com/mail/?view=cm&fs=1&to=h.atef3337@gmail.com"><img src="gmail.svg" width="44" height="44" alt="Gmail"></a>
 </p>
 
 <p align="center">Software Developer focused primarily on backend development, building Python and Java systems with applied AI. Experienced in auth, payments, SQL, automation, and scraping across full-time and freelance work.</p>
