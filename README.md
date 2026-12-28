@@ -1,13 +1,7 @@
 <p align="center"><img src="banner.svg" alt="Hesham Atef, Software Developer" width="100%"></p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/hesham-atef33/" aria-label="LinkedIn">
-    <img src="linkedin.svg" width="44" height="44" alt="LinkedIn">
-  </a>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=h.atef3337@gmail.com" aria-label="Gmail">
-    <img src="gmail.svg" width="44" height="44" alt="Gmail">
-  </a>
+  <a href="https://www.linkedin.com/in/hesham-atef33/"><img src="linkedin.svg" width="44" height="44" alt="LinkedIn"></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://mail.google.com/mail/?view=cm&fs=1&to=h.atef3337@gmail.com"><img src="gmail.svg" width="44" height="44" alt="Gmail"></a>
 </p>
 
 <p align="center">Software Developer focused primarily on backend development, building Python and Java systems with applied AI. Experienced in auth, payments, SQL, automation, and scraping across full-time and freelance work.</p>
