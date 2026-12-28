@@ -1,14 +1,45 @@
 <p align="center"><img src="banner.svg" alt="Hesham Atef, Software Developer" width="100%"></p>
 
 <p align="center">
-<a href="https://www.linkedin.com/in/hesham-atef33/"><img src="https://img.shields.io/badge/LinkedIn-1a1612?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyBmaWxsPSIjMEE2NkMyIiByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU+TGlua2VkSW48L3RpdGxlPjxwYXRoIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2MtMS4xNDQgMC0yLjA2My0uOTI2LTIuMDYzLTIuMDY1IDAtMS4xMzguOTItMi4wNjMgMi4wNjMtMi4wNjMgMS4xNCAwIDIuMDY0LjkyNSAyLjA2NCAyLjA2MyAwIDEuMTM5LS45MjUgMi4wNjUtMi4wNjQgMi4wNjV6bTEuNzgyIDEzLjAxOUgzLjU1NVY5aDMuNTY0djExLjQ1MnpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDUxQzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAuNzc0IDIzLjIgMCAyMi4yMjIgMGguMDAzeiIvPjwvc3ZnPg==&logoColor=d4a24e" alt="LinkedIn"></a><a href="mailto:h.atef3337@gmail.com"><img src="https://img.shields.io/badge/Email-1a1612?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email"></a>
+  <a href="https://www.linkedin.com/in/hesham-atef33/" aria-label="LinkedIn">
+    <img src="https://img.shields.io/badge/-1a1612?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyBmaWxsPSIjMEE2NkMyIiByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU+TGlua2VkSW48L3RpdGxlPjxwYXRoIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2MtMS4xNDQgMC0yLjA2My0uOTI2LTIuMDYzLTIuMDY1IDAtMS4xMzguOTItMi4wNjMgMi4wNjMtMi4wNjMgMS4xNCAwIDIuMDY0LjkyNSAyLjA2NCAyLjA2MyAwIDEuMTM5LS45MjUgMi4wNjUtMi4wNjQgMi4wNjV6bTEuNzgyIDEzLjAxOUgzLjU1NVY5aDMuNTY0djExLjQ1MnpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDUxQzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAuNzc0IDIzLjIgMCAyMi4yMjIgMGguMDAzeiIvPjwvc3ZnPg==&logoColor=d4a24e" height="36" alt="LinkedIn">
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=h.atef3337@gmail.com" aria-label="Gmail">
+    <img src="https://img.shields.io/badge/-1a1612?style=for-the-badge&logo=gmail&logoColor=EA4335" height="36" alt="Gmail">
+  </a>
 </p>
 
 <p align="center">Software Developer focused primarily on backend development, building Python and Java systems with applied AI. Experienced in auth, payments, SQL, automation, and scraping across full-time and freelance work.</p>
 
 ## Technologies
 
-<p align="left"><img src="https://img.shields.io/badge/Python-1a1612?style=for-the-badge&logo=python&logoColor=4B8BBE" alt="Python"><img src="https://img.shields.io/badge/Java-1a1612?style=for-the-badge&logo=openjdk&logoColor=F89820" alt="Java"><img src="https://img.shields.io/badge/JavaScript-1a1612?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript"><img src="https://img.shields.io/badge/HTML-1a1612?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML"><img src="https://img.shields.io/badge/Django-1a1612?style=for-the-badge&logo=django&logoColor=44B78B" alt="Django"><img src="https://img.shields.io/badge/FastAPI-1a1612?style=for-the-badge&logo=fastapi&logoColor=009688" alt="FastAPI"><img src="https://img.shields.io/badge/Flask-1a1612?style=for-the-badge&logo=flask&logoColor=ffffff" alt="Flask"><img src="https://img.shields.io/badge/Spring%20Boot-1a1612?style=for-the-badge&logo=springboot&logoColor=6DB33F" alt="Spring Boot"><img src="https://img.shields.io/badge/React-1a1612?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"><img src="https://img.shields.io/badge/Thymeleaf-1a1612?style=for-the-badge&logo=thymeleaf&logoColor=4A9E3F" alt="Thymeleaf"><img src="https://img.shields.io/badge/PyQt-1a1612?style=for-the-badge&logo=qt&logoColor=41CD52" alt="PyQt"><img src="https://img.shields.io/badge/Streamlit-1a1612?style=for-the-badge&logo=streamlit&logoColor=FF4B4B" alt="Streamlit"><img src="https://img.shields.io/badge/scikit--learn-1a1612?style=for-the-badge&logo=scikitlearn&logoColor=F7931E" alt="scikit-learn"><img src="https://img.shields.io/badge/Pandas-1a1612?style=for-the-badge&logo=pandas&logoColor=E70488" alt="Pandas"><img src="https://img.shields.io/badge/Selenium-1a1612?style=for-the-badge&logo=selenium&logoColor=43B02A" alt="Selenium"><img src="https://img.shields.io/badge/PostgreSQL-1a1612?style=for-the-badge&logo=postgresql&logoColor=6C8EEF" alt="PostgreSQL"><img src="https://img.shields.io/badge/MySQL-1a1612?style=for-the-badge&logo=mysql&logoColor=4479A1" alt="MySQL"><img src="https://img.shields.io/badge/MongoDB-1a1612?style=for-the-badge&logo=mongodb&logoColor=47A248" alt="MongoDB"><img src="https://img.shields.io/badge/SQLite-1a1612?style=for-the-badge&logo=sqlite&logoColor=7CC4F0" alt="SQLite"><img src="https://img.shields.io/badge/SQLAlchemy-1a1612?style=for-the-badge&logo=sqlalchemy&logoColor=D71F00" alt="SQLAlchemy"><img src="https://img.shields.io/badge/Docker%20Compose-1a1612?style=for-the-badge&logo=docker&logoColor=2496ED" alt="Docker Compose"><img src="https://img.shields.io/badge/Keycloak-1a1612?style=for-the-badge&logo=keycloak&logoColor=4D9FD6" alt="Keycloak"><img src="https://img.shields.io/badge/Git-1a1612?style=for-the-badge&logo=git&logoColor=F05032" alt="Git"><img src="https://img.shields.io/badge/Odoo-1a1612?style=for-the-badge&logo=odoo&logoColor=B58BB0" alt="Odoo"></p>
+<p align="left">
+  <img src="https://img.shields.io/badge/Python-1a1612?style=for-the-badge&logo=python&logoColor=4B8BBE" alt="Python">
+  <img src="https://img.shields.io/badge/Java-1a1612?style=for-the-badge&logo=openjdk&logoColor=F89820" alt="Java">
+  <img src="https://img.shields.io/badge/JavaScript-1a1612?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript">
+  <img src="https://img.shields.io/badge/HTML-1a1612?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML">
+  <img src="https://img.shields.io/badge/Django-1a1612?style=for-the-badge&logo=django&logoColor=44B78B" alt="Django">
+  <img src="https://img.shields.io/badge/FastAPI-1a1612?style=for-the-badge&logo=fastapi&logoColor=009688" alt="FastAPI">
+  <img src="https://img.shields.io/badge/Flask-1a1612?style=for-the-badge&logo=flask&logoColor=ffffff" alt="Flask">
+  <img src="https://img.shields.io/badge/Spring%20Boot-1a1612?style=for-the-badge&logo=springboot&logoColor=6DB33F" alt="Spring Boot">
+  <img src="https://img.shields.io/badge/React-1a1612?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
+  <img src="https://img.shields.io/badge/Thymeleaf-1a1612?style=for-the-badge&logo=thymeleaf&logoColor=4A9E3F" alt="Thymeleaf">
+  <img src="https://img.shields.io/badge/PyQt-1a1612?style=for-the-badge&logo=qt&logoColor=41CD52" alt="PyQt">
+  <img src="https://img.shields.io/badge/Streamlit-1a1612?style=for-the-badge&logo=streamlit&logoColor=FF4B4B" alt="Streamlit">
+  <img src="https://img.shields.io/badge/scikit--learn-1a1612?style=for-the-badge&logo=scikitlearn&logoColor=F7931E" alt="scikit-learn">
+  <img src="https://img.shields.io/badge/Pandas-1a1612?style=for-the-badge&logo=pandas&logoColor=E70488" alt="Pandas">
+  <img src="https://img.shields.io/badge/Selenium-1a1612?style=for-the-badge&logo=selenium&logoColor=43B02A" alt="Selenium">
+  <img src="https://img.shields.io/badge/PostgreSQL-1a1612?style=for-the-badge&logo=postgresql&logoColor=6C8EEF" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/MySQL-1a1612?style=for-the-badge&logo=mysql&logoColor=4479A1" alt="MySQL">
+  <img src="https://img.shields.io/badge/MongoDB-1a1612?style=for-the-badge&logo=mongodb&logoColor=47A248" alt="MongoDB">
+  <img src="https://img.shields.io/badge/SQLite-1a1612?style=for-the-badge&logo=sqlite&logoColor=7CC4F0" alt="SQLite">
+  <img src="https://img.shields.io/badge/SQLAlchemy-1a1612?style=for-the-badge&logo=sqlalchemy&logoColor=D71F00" alt="SQLAlchemy">
+  <img src="https://img.shields.io/badge/Docker%20Compose-1a1612?style=for-the-badge&logo=docker&logoColor=2496ED" alt="Docker Compose">
+  <img src="https://img.shields.io/badge/Keycloak-1a1612?style=for-the-badge&logo=keycloak&logoColor=4D9FD6" alt="Keycloak">
+  <img src="https://img.shields.io/badge/Git-1a1612?style=for-the-badge&logo=git&logoColor=F05032" alt="Git">
+  <img src="https://img.shields.io/badge/Odoo-1a1612?style=for-the-badge&logo=odoo&logoColor=B58BB0" alt="Odoo">
+</p>
 
 ## Software engineering and backend concepts
 
