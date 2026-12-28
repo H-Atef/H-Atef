@@ -9,30 +9,30 @@
 ## Technologies
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Python-1a1612?style=for-the-badge&logo=python&logoColor=4B8BBE" alt="Python">
-  <img src="https://img.shields.io/badge/Java-1a1612?style=for-the-badge&logo=openjdk&logoColor=F89820" alt="Java">
-  <img src="https://img.shields.io/badge/JavaScript-1a1612?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript">
-  <img src="https://img.shields.io/badge/HTML-1a1612?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML">
-  <img src="https://img.shields.io/badge/Django-1a1612?style=for-the-badge&logo=django&logoColor=44B78B" alt="Django">
-  <img src="https://img.shields.io/badge/FastAPI-1a1612?style=for-the-badge&logo=fastapi&logoColor=009688" alt="FastAPI">
-  <img src="https://img.shields.io/badge/Flask-1a1612?style=for-the-badge&logo=flask&logoColor=ffffff" alt="Flask">
-  <img src="https://img.shields.io/badge/Spring%20Boot-1a1612?style=for-the-badge&logo=springboot&logoColor=6DB33F" alt="Spring Boot">
-  <img src="https://img.shields.io/badge/React-1a1612?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
-  <img src="https://img.shields.io/badge/Thymeleaf-1a1612?style=for-the-badge&logo=thymeleaf&logoColor=4A9E3F" alt="Thymeleaf">
-  <img src="https://img.shields.io/badge/PyQt-1a1612?style=for-the-badge&logo=qt&logoColor=41CD52" alt="PyQt">
-  <img src="https://img.shields.io/badge/Streamlit-1a1612?style=for-the-badge&logo=streamlit&logoColor=FF4B4B" alt="Streamlit">
-  <img src="https://img.shields.io/badge/scikit--learn-1a1612?style=for-the-badge&logo=scikitlearn&logoColor=F7931E" alt="scikit-learn">
-  <img src="https://img.shields.io/badge/Pandas-1a1612?style=for-the-badge&logo=pandas&logoColor=E70488" alt="Pandas">
-  <img src="https://img.shields.io/badge/Selenium-1a1612?style=for-the-badge&logo=selenium&logoColor=43B02A" alt="Selenium">
-  <img src="https://img.shields.io/badge/PostgreSQL-1a1612?style=for-the-badge&logo=postgresql&logoColor=6C8EEF" alt="PostgreSQL">
-  <img src="https://img.shields.io/badge/MySQL-1a1612?style=for-the-badge&logo=mysql&logoColor=4479A1" alt="MySQL">
-  <img src="https://img.shields.io/badge/MongoDB-1a1612?style=for-the-badge&logo=mongodb&logoColor=47A248" alt="MongoDB">
-  <img src="https://img.shields.io/badge/SQLite-1a1612?style=for-the-badge&logo=sqlite&logoColor=7CC4F0" alt="SQLite">
-  <img src="https://img.shields.io/badge/SQLAlchemy-1a1612?style=for-the-badge&logo=sqlalchemy&logoColor=D71F00" alt="SQLAlchemy">
-  <img src="https://img.shields.io/badge/Docker%20Compose-1a1612?style=for-the-badge&logo=docker&logoColor=2496ED" alt="Docker Compose">
-  <img src="https://img.shields.io/badge/Keycloak-1a1612?style=for-the-badge&logo=keycloak&logoColor=4D9FD6" alt="Keycloak">
-  <img src="https://img.shields.io/badge/Git-1a1612?style=for-the-badge&logo=git&logoColor=F05032" alt="Git">
-  <img src="https://img.shields.io/badge/Odoo-1a1612?style=for-the-badge&logo=odoo&logoColor=B58BB0" alt="Odoo">
+  <img src="https://img.shields.io/badge/Python-161b22?style=for-the-badge&logo=python&logoColor=4B8BBE" alt="Python">
+  <img src="https://img.shields.io/badge/Java-161b22?style=for-the-badge&logo=openjdk&logoColor=F89820" alt="Java">
+  <img src="https://img.shields.io/badge/JavaScript-161b22?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript">
+  <img src="https://img.shields.io/badge/HTML-161b22?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML">
+  <img src="https://img.shields.io/badge/Django-161b22?style=for-the-badge&logo=django&logoColor=44B78B" alt="Django">
+  <img src="https://img.shields.io/badge/FastAPI-161b22?style=for-the-badge&logo=fastapi&logoColor=009688" alt="FastAPI">
+  <img src="https://img.shields.io/badge/Flask-161b22?style=for-the-badge&logo=flask&logoColor=ffffff" alt="Flask">
+  <img src="https://img.shields.io/badge/Spring%20Boot-161b22?style=for-the-badge&logo=springboot&logoColor=6DB33F" alt="Spring Boot">
+  <img src="https://img.shields.io/badge/React-161b22?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
+  <img src="https://img.shields.io/badge/Thymeleaf-161b22?style=for-the-badge&logo=thymeleaf&logoColor=4A9E3F" alt="Thymeleaf">
+  <img src="https://img.shields.io/badge/PyQt-161b22?style=for-the-badge&logo=qt&logoColor=41CD52" alt="PyQt">
+  <img src="https://img.shields.io/badge/Streamlit-161b22?style=for-the-badge&logo=streamlit&logoColor=FF4B4B" alt="Streamlit">
+  <img src="https://img.shields.io/badge/scikit--learn-161b22?style=for-the-badge&logo=scikitlearn&logoColor=F7931E" alt="scikit-learn">
+  <img src="https://img.shields.io/badge/Pandas-161b22?style=for-the-badge&logo=pandas&logoColor=E70488" alt="Pandas">
+  <img src="https://img.shields.io/badge/Selenium-161b22?style=for-the-badge&logo=selenium&logoColor=43B02A" alt="Selenium">
+  <img src="https://img.shields.io/badge/PostgreSQL-161b22?style=for-the-badge&logo=postgresql&logoColor=6C8EEF" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/MySQL-161b22?style=for-the-badge&logo=mysql&logoColor=4479A1" alt="MySQL">
+  <img src="https://img.shields.io/badge/MongoDB-161b22?style=for-the-badge&logo=mongodb&logoColor=47A248" alt="MongoDB">
+  <img src="https://img.shields.io/badge/SQLite-161b22?style=for-the-badge&logo=sqlite&logoColor=7CC4F0" alt="SQLite">
+  <img src="https://img.shields.io/badge/SQLAlchemy-161b22?style=for-the-badge&logo=sqlalchemy&logoColor=D71F00" alt="SQLAlchemy">
+  <img src="https://img.shields.io/badge/Docker%20Compose-161b22?style=for-the-badge&logo=docker&logoColor=2496ED" alt="Docker Compose">
+  <img src="https://img.shields.io/badge/Keycloak-161b22?style=for-the-badge&logo=keycloak&logoColor=4D9FD6" alt="Keycloak">
+  <img src="https://img.shields.io/badge/Git-161b22?style=for-the-badge&logo=git&logoColor=F05032" alt="Git">
+  <img src="https://img.shields.io/badge/Odoo-161b22?style=for-the-badge&logo=odoo&logoColor=B58BB0" alt="Odoo">
 </p>
 
 ## Software engineering and backend concepts
